@@ -13,6 +13,7 @@
 85.198.109.79,2053,RU,Hosting technology LTD
 85.198.109.79,8443,RU,Hosting technology LTD
 188.120.239.45,2053,RU,JSC IOT
+185.211.170.101,2053,RU,JSC TIMEWEB
 95.46.1.22,2053,RU,Stolica Telecom Ltd
 95.46.1.22,8443,RU,Stolica Telecom Ltd
 95.171.21.193,443,RU,Universum bit Ltd
