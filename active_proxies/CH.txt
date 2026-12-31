@@ -1,5 +1,7 @@
-185.195.69.200,8443,CH,Datasource AG
 195.141.59.27,443,CH,Trueb AG
 188.213.130.187,443,CH,Infomaniak Network SA
+185.195.69.200,8443,CH,Datasource AG
 16.63.207.85,443,CH,Amazon Data Services Switzerland
+45.134.133.139,443,CH,eDurable SA
 194.147.173.117,443,CH,Trueb AG
+194.147.173.116,443,CH,Trueb AG
